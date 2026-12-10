@@ -1,4 +1,5 @@
 filename,object_location,image_small,image_thumb
+
 img_001.jpg,/objects/img_001.jpg,/objects/small/img_001_sm.jpg,/objects/thumbs/img_001_th.jpg
 img_002.jpg,/objects/img_002.jpg,/objects/small/img_002_sm.jpg,/objects/thumbs/img_002_th.jpg
 img_003.jpg,/objects/img_003.jpg,/objects/small/img_003_sm.jpg,/objects/thumbs/img_003_th.jpg
